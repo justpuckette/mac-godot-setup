@@ -1,0 +1,39 @@
+# === Godot 4 project .gitignore (mobile) ===
+# Drop this in each game project's repo root as ".gitignore".
+# Commit everything else — including export_presets.cfg — so export
+# configuration travels with the project between machines.
+
+# Godot editor cache / imported assets (regenerated per-machine)
+.godot/
+# Legacy Godot 3 import cache (harmless to keep)
+.import/
+export.cfg
+
+# Android gradle build output (regenerated; huge)
+android/build/
+android/.gradle/
+# Keep android/build/ config if you customize it? Then remove the line above
+# and instead ignore only: android/build/build/
+
+# Exported binaries / build artifacts
+*.apk
+*.aab
+*.ipa
+/build/
+/exports/
+/bin/
+
+# iOS Xcode project output (Godot regenerates the .xcodeproj on export)
+*.xcarchive
+ios/build/
+
+# --- SECRETS: never commit signing material ---
+# Release keystore + passwords stay in your password manager, NOT git.
+*.keystore
+*.jks
+release.keystore
+keystore.properties
+export_credentials.cfg
+
+# macOS cruft
+.DS_Store
